@@ -1,1 +1,33 @@
-[]
+{
+  "name": "Y\u016bz\u014dn\u014d",
+  "badgeLabel": "Y\u016b",
+  "signingKey": "cbec121aa82ebb02aaa73806992e0368a97d47b5451ed6524816d03084c45905",
+  "contact": {
+    "website": "https://yuzono.github.io",
+    "discord": "https://discord.gg/85MZhUX688"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Doramasflix",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflix",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-es.doramasflix-v14.56.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflix.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "56",
+        "versionName": "14.56",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "1955566742338181506",
+            "name": "Doramasflix",
+            "language": "es",
+            "homeUrl": "https://doramasflix.in"
+          }
+        ]
+      }
+    ]
+  }
+}
