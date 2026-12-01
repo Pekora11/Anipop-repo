@@ -1,10 +1,10 @@
 {
-  "name": "Y\u016bz\u014dn\u014d",
-  "badgeLabel": "Y\u016b",
-  "signingKey": "cbec121aa82ebb02aaa73806992e0368a97d47b5451ed6524816d03084c45905",
+  "name": "Anipop",
+  "badgeLabel": "AP",
+  "signingKey": "fb94cbe288e9bfe4be6e7748a08dbc46a1466c2d4eb59c5b818d1ddb070ffcaf",
   "contact": {
-    "website": "https://yuzono.github.io",
-    "discord": "https://discord.gg/85MZhUX688"
+    "website": "https://github.com/Pekora11/Anipop",
+    "discord": ""
   },
   "extensionList": {
     "extensions": [
@@ -12,8 +12,8 @@
         "name": "Doramasflix",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflix",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/apk/aniyomi-es.doramasflix-v14.56.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/anime-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflix.png"
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramasflix-v14.56.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflix.png"
         },
         "extensionLib": "14",
         "versionCode": "56",
