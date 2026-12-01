@@ -12,17 +12,17 @@
         "name": "Doramasflix Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflixanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramasflixanipop-v14.8.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramasflixanipop-v14.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflixanipop.png"
         },
         "extensionLib": "14",
-        "versionCode": "8",
-        "versionName": "14.8",
+        "versionCode": "9",
+        "versionName": "14.9",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
-            "id": "7907826045344208627",
-            "name": "Doramasflix Anipop",
+            "id": "2319452570504304414",
+            "name": "Doramasflix",
             "language": "es",
             "homeUrl": "https://doramasflix.in"
           }
