@@ -1,0 +1,33 @@
+{
+  "name": "Anipop",
+  "badgeLabel": "AP",
+  "signingKey": "fb94cbe288e9bfe4be6e7748a08dbc46a1466c2d4eb59c5b818d1ddb070ffcaf",
+  "contact": {
+    "website": "https://github.com/Pekora11/Anipop",
+    "discord": ""
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Doramasflix Anipop",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflixanipop",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramasflixanipop-v14.11.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflixanipop.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "11",
+        "versionName": "14.11",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2319452570504304414",
+            "name": "Doramasflix",
+            "language": "es",
+            "homeUrl": "https://doramasflix.io"
+          }
+        ]
+      }
+    ]
+  }
+}
