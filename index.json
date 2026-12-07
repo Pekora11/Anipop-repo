@@ -27,6 +27,26 @@
             "homeUrl": "https://doramasflix.io"
           }
         ]
+      },
+      {
+        "name": "TVAnime Anipop",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.tvanime",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.tvanime-v14.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.tvanime.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "1",
+        "versionName": "14.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6843653111544137564",
+            "name": "TVAnime",
+            "language": "es",
+            "homeUrl": "https://tvanime.tv"
+          }
+        ]
       }
     ]
   }
