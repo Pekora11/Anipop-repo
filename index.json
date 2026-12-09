@@ -32,12 +32,12 @@
         "name": "HentaiYT",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaiyt",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.hentaiyt-v16.1.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.hentaiyt-v16.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaiyt.png"
         },
         "extensionLib": "16",
-        "versionCode": "1",
-        "versionName": "16.1",
+        "versionCode": "2",
+        "versionName": "16.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
