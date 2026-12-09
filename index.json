@@ -9,6 +9,26 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "Anime-JL Anipop",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.animejlanipop",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.animejlanipop-v16.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animejlanipop.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6843653112000000301",
+            "name": "Anime-JL",
+            "language": "es",
+            "homeUrl": "https://www.anime-jl.net"
+          }
+        ]
+      },
+      {
         "name": "Doramasflix Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflixanipop",
         "resources": {
