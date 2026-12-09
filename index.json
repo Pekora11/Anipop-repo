@@ -49,11 +49,11 @@
         ]
       },
       {
-        "name": "Latanime",
-        "packageName": "eu.kanade.tachiyomi.animeextension.es.latanime",
+        "name": "Latanime Anipop",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.latanimeanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latanime-v16.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.latanime.png"
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latanimeanipop-v16.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.latanimeanipop.png"
         },
         "extensionLib": "16",
         "versionCode": "1",
@@ -62,7 +62,7 @@
         "sources": [
           {
             "id": "6843653112000000201",
-            "name": "Latanime",
+            "name": "Latanime Anipop",
             "language": "es",
             "homeUrl": "https://latanime.org"
           }
