@@ -49,6 +49,26 @@
         ]
       },
       {
+        "name": "Latanime",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.latanime",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latanime-v16.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.latanime.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6843653112000000201",
+            "name": "Latanime",
+            "language": "es",
+            "homeUrl": "https://latanime.org"
+          }
+        ]
+      },
+      {
         "name": "LatinoHentai",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.latinohentai",
         "resources": {
