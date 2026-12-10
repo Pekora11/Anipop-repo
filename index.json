@@ -92,12 +92,12 @@
         "name": "LatinoHentai",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.latinohentai",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latinohentai-v14.5.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latinohentai-v14.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.latinohentai.png"
         },
         "extensionLib": "14",
-        "versionCode": "5",
-        "versionName": "14.5",
+        "versionCode": "6",
+        "versionName": "14.6",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
