@@ -112,13 +112,13 @@
         "name": "Monoschinos Pop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.monoschinosanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.monoschinosanipop-v16.1.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.monoschinosanipop-v16.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.monoschinosanipop.png"
         },
         "extensionLib": "16",
-        "versionCode": "1",
-        "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_MIXED",
+        "versionCode": "2",
+        "versionName": "16.2",
+        "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
             "id": "6843653112000000401",
