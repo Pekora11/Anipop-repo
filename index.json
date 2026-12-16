@@ -152,16 +152,16 @@
         "name": "PelisGO Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.pelisgoanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.pelisgoanipop-v16.1.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.pelisgoanipop-v16.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.pelisgoanipop.png"
         },
         "extensionLib": "16",
-        "versionCode": "1",
-        "versionName": "16.1",
+        "versionCode": "2",
+        "versionName": "16.2",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
-            "id": "6843653112000000601",
+            "id": "6843653112000000701",
             "name": "PelisGO",
             "language": "es",
             "homeUrl": "https://pelisgo.online"
