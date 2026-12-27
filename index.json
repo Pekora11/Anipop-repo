@@ -12,12 +12,12 @@
         "name": "Anime-JL Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.animejlanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.animejlanipop-v16.2.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.animejlanipop-v16.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.animejlanipop.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -32,12 +32,12 @@
         "name": "Doramaexpresso",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.doramaexpressanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramaexpressanipop-v16.5.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramaexpressanipop-v16.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramaexpressanipop.png"
         },
         "extensionLib": "16",
-        "versionCode": "5",
-        "versionName": "16.5",
+        "versionCode": "6",
+        "versionName": "16.6",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -52,12 +52,12 @@
         "name": "Doramasflix Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.doramasflixanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramasflixanipop-v14.12.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.doramasflixanipop-v14.13.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.doramasflixanipop.png"
         },
         "extensionLib": "14",
-        "versionCode": "12",
-        "versionName": "14.12",
+        "versionCode": "13",
+        "versionName": "14.13",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -72,12 +72,12 @@
         "name": "Hentai Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaianipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.hentaianipop-v16.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.hentaianipop-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaianipop.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -112,12 +112,12 @@
         "name": "Latanime Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.latanimeanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latanimeanipop-v16.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latanimeanipop-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.latanimeanipop.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -132,12 +132,12 @@
         "name": "LatinoHentai",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.latinohentai",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latinohentai-v16.6.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.latinohentai-v16.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.latinohentai.png"
         },
         "extensionLib": "16",
-        "versionCode": "6",
-        "versionName": "16.6",
+        "versionCode": "7",
+        "versionName": "16.7",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -152,12 +152,12 @@
         "name": "Monoschinos Pop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.monoschinosanipop",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.monoschinosanipop-v16.3.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.monoschinosanipop-v16.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.monoschinosanipop.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -212,12 +212,12 @@
         "name": "TVAnime Anipop",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.tvanime",
         "resources": {
-          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.tvanime-v14.7.apk",
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.tvanime-v14.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.tvanime.png"
         },
         "extensionLib": "14",
-        "versionCode": "7",
-        "versionName": "14.7",
+        "versionCode": "8",
+        "versionName": "14.8",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
