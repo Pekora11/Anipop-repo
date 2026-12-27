@@ -207,6 +207,26 @@
             "homeUrl": "https://tvanime.tv"
           }
         ]
+      },
+      {
+        "name": "UnderHentai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.underhentai",
+        "resources": {
+          "apkUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/apk/aniyomi-es.underhentai-v16.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/Pekora11/Anipop-repo@repo/icon/eu.kanade.tachiyomi.animeextension.es.underhentai.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6843653112000000801",
+            "name": "UnderHentai",
+            "language": "es",
+            "homeUrl": "https://www.underhentai.net"
+          }
+        ]
       }
     ]
   }
